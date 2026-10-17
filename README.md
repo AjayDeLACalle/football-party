@@ -21,7 +21,7 @@ Ein gelb gekleideter Schiri greift nach der Karte, holt aus und zeigt sie; danac
 
 Nach der Verteilung wählt die App zufällig einen Startspieler und die Spielrichtung (im oder gegen den Uhrzeigersinn). Die Gruppe spielt und rät selbst. Die App bietet „Imposter aufdecken“, zeigt die Namen und gespeicherten Mitspielerfiguren der Imposter und erlaubt eine neue Runde mit einem anderen Fußballer. Beim Wiederholen werden die letzten sechs Namen vermieden. Die Aufdeckung erzeugt einen roten Bildschirm-Effekt. Keine Abstimmung, Punkte oder automatische Gewinnerentscheidung.
 
-Die Schwierigkeit richtet sich nach Bekanntheit: leicht Weltstars und berühmte Legenden; mittel bekannte Topspieler und Legenden; schwer erkennbare Profis aus den Top-5-Ligen, z. B. Arnaud Kalimuendo, Omari Hutchinson und Riccardo Calafiori. Es gibt **96 unterschiedliche Fußballernamen**, 32 pro Stufe. Das ist ein kuratierter Pool, keine vollständige oder automatisch aktualisierte Ligadatenbank.
+Die Schwierigkeit richtet sich nach Bekanntheit: leicht Weltstars und berühmte Legenden; mittel bekannte Spieler großer Vereine und gute Champions-League-Spieler sowie die bisherigen Legenden; schwer erkennbare Profis aus den Top-5-Ligen, z. B. Arnaud Kalimuendo, Omari Hutchinson und Riccardo Calafiori. Es gibt **164 unterschiedliche Fußballernamen**: 32 leicht, **100 mittel**, 32 schwer. Mittel wurde um 68 Namen erweitert, z. B. Saka, Musiala, Wirtz, Pedri, Dembélé und Gyökeres. Das ist ein kuratierter Pool, keine vollständige oder automatisch aktualisierte Ligadatenbank.
 
 ### Bombe
 

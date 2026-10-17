@@ -64,7 +64,11 @@ test('replay selects a fresh footballer from the chosen difficulty', () => {
 
 test('all name pools are nonempty, unique and separate by familiarity', () => {
   const all = Object.values(footballers).flat();
-  assert.equal(all.length, 96);
+  assert.equal(all.length, 164);
+  assert.equal(footballers.easy.length, 32);
+  assert.equal(footballers.medium.length, 100);
+  assert.equal(footballers.hard.length, 32);
+  for (const name of ['Bukayo Saka', 'Jamal Musiala', 'Florian Wirtz', 'Pedri', 'Ousmane Dembélé', 'Viktor Gyökeres']) assert.ok(footballers.medium.includes(name));
   assert.equal(new Set(all).size, all.length);
   assert.ok(footballers.easy.includes('Lionel Messi'));
   assert.ok(footballers.easy.includes('Pelé'));

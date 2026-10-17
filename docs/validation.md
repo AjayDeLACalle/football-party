@@ -1,6 +1,17 @@
 # Prüfung von Footy Party
 
-Stand: 9. Oktober 2026.
+Stand: 17. Oktober 2026 (Katalogerweiterung; die nachfolgenden UI-Prüfungen stammen vom 9. Oktober).
+
+## Erweiterung von Mittel auf 100
+
+- Genau 100 mittlere Namen, insgesamt 164 ohne Überschneidungen: Leicht und Schwer weiterhin je 32. Die vorhandenen mittleren Namen bleiben erhalten, 68 neue bekannte Spieler aus Topclubs und Champions-League-Mannschaften kommen dazu.
+- Karrierevereine und etablierte Positionen anhand der 68 verlinkten Spielerprofile geprüft; Quellen in `docs/football-data.md`. Hinweise sind zweisprachig und beziehen sich auf die Karriere, nicht zwingend den aktuellen Verein. Leverkusen und Sporting haben passende Liga-Hinweise.
+- `npm run typecheck` und alle 27 Modelltests erfolgreich. Der Pooltest prüft die Größen 32/100/32, globale Einzigartigkeit und repräsentative neue Namen; der bestehende Hinweistest prüft alle 164 Fußballer.
+- Mobiler Chromium-Browsertest des statischen Exports: neuer Name Viktor Gyökeres aus dem hinteren Teil des 100er-Pools, Primeira-Liga-Hinweis auf Deutsch/Englisch, geheime Übergabe, gleicher Name für normale Mitspieler und manuelle Aufdeckung erfolgreich; keine JavaScript-/Konsolenfehler.
+- `npm run build:pages` erfolgreich. Keine Abhängigkeits- oder Spiellogikänderung; native Geräteprüfungen wurden für diese Datenänderung nicht wiederholt.
+
+## Vorheriger UI-Stand
+
 
 - `npm run typecheck`: erfolgreich. `npm test`: 27 erfolgreiche Modelltests für Rollenverteilung, sichere Übergabe, abgebrochene Ziehanimation, Wiederholung, Hinweise, Kombinationen, Profilmigration, Bombenzeit, zufälligen Gruppenstart und sechs zurückliegende Inhalte.
 - Expo-Export für iOS, Android und Web erfolgreich; GitHub-Pages-Export mit `/football-party`-Basispfad erfolgreich. Native Exporte sind JavaScript-/Hermes-Bundles, keine Store-Builds.
