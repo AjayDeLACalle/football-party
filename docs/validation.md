@@ -8,6 +8,7 @@ Stand: 17. Oktober 2026 (Katalogerweiterung; die nachfolgenden UI-Prüfungen sta
 - Karrierevereine und etablierte Positionen anhand der 68 verlinkten Spielerprofile geprüft; Quellen in `docs/football-data.md`. Hinweise sind zweisprachig und beziehen sich auf die Karriere, nicht zwingend den aktuellen Verein. Leverkusen und Sporting haben passende Liga-Hinweise.
 - `npm run typecheck` und alle 27 Modelltests erfolgreich. Der Pooltest prüft die Größen 32/100/32, globale Einzigartigkeit und repräsentative neue Namen; der bestehende Hinweistest prüft alle 164 Fußballer.
 - Mobiler Chromium-Browsertest des statischen Exports: neuer Name Viktor Gyökeres aus dem hinteren Teil des 100er-Pools, Primeira-Liga-Hinweis auf Deutsch/Englisch, geheime Übergabe, gleicher Name für normale Mitspieler und manuelle Aufdeckung erfolgreich; keine JavaScript-/Konsolenfehler.
+- Öffentliche Pages-Version am 17. Oktober: aktuelle HTML-Bundlereferenz und SHA-256 des geladenen JavaScripts stimmen mit dem Export überein. Derselbe mittlere Spielfluss mit neuem Namen und neuem Hinweis besteht auch mit den veröffentlichten Antworten.
 - `npm run build:pages` erfolgreich. Keine Abhängigkeits- oder Spiellogikänderung; native Geräteprüfungen wurden für diese Datenänderung nicht wiederholt.
 
 ## Vorheriger UI-Stand
